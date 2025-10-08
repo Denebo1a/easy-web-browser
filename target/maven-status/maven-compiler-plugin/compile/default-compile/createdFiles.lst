@@ -1,0 +1,7 @@
+com\browser\ui\MainWindow.class
+com\browser\util\BookmarkManager.class
+com\browser\model\BrowserTab.class
+com\browser\ui\MainWindow$1.class
+com\browser\WebBrowserApp.class
+com\browser\model\Bookmark.class
+com\browser\util\BookmarkManager$1.class
